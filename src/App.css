@@ -1,0 +1,11 @@
+.catalog-layout {
+  display: flex;
+  font-family: 'Poppins';
+  min-height: calc(100vh - var(--navbar-height));
+}
+
+@media (max-width: 900px) {
+  .catalog-layout {
+    flex-direction: column;
+  }
+}
